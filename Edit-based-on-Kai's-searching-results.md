@@ -39,7 +39,7 @@ The microbiological signature of human cutaneous leishmaniasis lesions chronic s
 Chunan: paper link: https://onlinelibrary.wiley.com/doi/10.1111/ced.14592
 
 ### https://www.ncbi.nlm.nih.gov/bioproject/375819
-Genomics, Biomarkers and Mechanisms of Healing in Chronic Wounds 82 samples chronic wounds maybe interesting. host: age, sex and disease fields. Could be cool.
+Genomics, Biomarkers, and Mechanisms of Healing in Chronic Wounds 82 samples chronic wounds maybe interesting. host: age, sex and disease fields. Could be cool.
 
 Chunan: 454 pyrosequencing, lots of NAs in metadata.
 Probably in our database design, sequencing type and platform are required features for each dataset. Thus, **people can understand the datasets without reviewing abstracts or full text.**
@@ -47,9 +47,9 @@ Probably in our database design, sequencing type and platform are required featu
 ### https://www.ncbi.nlm.nih.gov/bioproject/612439
 Microbial predictors of healing and short-term effect of debridement on the microbiome of chronic wounds 60 samples.
 
-Wounds maybe relevant but metadata is unclear to me. Looks like it has pre and post debridement and skin vs Wound exudate.
+Wounds may be relevant but metadata is unclear to me. Looks like it has pre- and post-debridement and skin vs Wound exudate.
 
-Chunan: 20 subjects, each has 3 samples from: pre- and post- debridgement wound, as well as healthy skin. This would be a good reference for me to expand my DFU analysis to other types of chronic wounds. haha...
+Chunan: 20 subjects, each has 3 samples from pre- and post-debridement wounds, as well as healthy skin. This would be a good reference for me to expand my DFU analysis to other types of chronic wounds. haha...
 
 
 
